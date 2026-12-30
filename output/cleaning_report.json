@@ -1,0 +1,307 @@
+{
+  "raw_rows": 2271,
+  "clean_rows": 2226,
+  "date_formats": {
+    "%Y-%m-%d": 2062,
+    "%m/%d/%Y": 150,
+    "%d-%m-%Y": 59
+  },
+  "unparseable_dates_dropped": 0,
+  "invalid_open_high_low_dropped": 0,
+  "duplicate_rows_dropped": 45,
+  "conflicting_duplicates_resolved": 1,
+  "bad_close_fixed": {
+    "missing": 28,
+    "zero_or_negative": 11,
+    "outside_day_range_spike": 15,
+    "total": 54
+  },
+  "bad_close_rows": [
+    {
+      "symbol": "AAPL",
+      "date": "2023-02-22",
+      "raw_close": 823.15
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2023-09-27",
+      "raw_close": null
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2023-12-15",
+      "raw_close": null
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2023-12-20",
+      "raw_close": null
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2024-05-02",
+      "raw_close": 0.0
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2024-06-12",
+      "raw_close": null
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2024-07-19",
+      "raw_close": 868.5500000000001
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2024-10-30",
+      "raw_close": 820.25
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2025-01-15",
+      "raw_close": null
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2025-01-24",
+      "raw_close": null
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2025-02-27",
+      "raw_close": null
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2025-03-07",
+      "raw_close": null
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2025-04-09",
+      "raw_close": 754.5999999999999
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2025-05-28",
+      "raw_close": 691.9
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2025-06-24",
+      "raw_close": null
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2025-08-28",
+      "raw_close": 704.0
+    },
+    {
+      "symbol": "AAPL",
+      "date": "2025-11-10",
+      "raw_close": null
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2023-01-25",
+      "raw_close": 496.95
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2023-02-03",
+      "raw_close": null
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2023-02-08",
+      "raw_close": -100.0
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2023-02-15",
+      "raw_close": null
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2023-03-03",
+      "raw_close": null
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2023-04-28",
+      "raw_close": 513.75
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2023-07-27",
+      "raw_close": -100.0
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2023-08-10",
+      "raw_close": 471.0
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2023-09-21",
+      "raw_close": null
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2024-05-29",
+      "raw_close": null
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2024-07-15",
+      "raw_close": -100.0
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2024-10-21",
+      "raw_close": 524.9
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2025-01-31",
+      "raw_close": null
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2025-02-17",
+      "raw_close": null
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2025-03-13",
+      "raw_close": null
+    },
+    {
+      "symbol": "GOOGL",
+      "date": "2025-08-14",
+      "raw_close": 0.0
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2023-01-30",
+      "raw_close": null
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2023-02-03",
+      "raw_close": null
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2023-05-02",
+      "raw_close": 0.0
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2023-05-19",
+      "raw_close": null
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2023-08-09",
+      "raw_close": null
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2023-09-06",
+      "raw_close": null
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2023-10-26",
+      "raw_close": null
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2023-11-14",
+      "raw_close": -100.0
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2024-02-06",
+      "raw_close": null
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2024-05-20",
+      "raw_close": 0.0
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2024-08-21",
+      "raw_close": null
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2024-12-30",
+      "raw_close": 967.1
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2025-02-11",
+      "raw_close": 1012.25
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2025-04-11",
+      "raw_close": null
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2025-05-12",
+      "raw_close": -100.0
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2025-06-11",
+      "raw_close": 968.0
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2025-07-18",
+      "raw_close": null
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2025-09-23",
+      "raw_close": 951.8
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2025-10-09",
+      "raw_close": 948.0
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2025-11-06",
+      "raw_close": 0.0
+    },
+    {
+      "symbol": "MSFT",
+      "date": "2025-11-14",
+      "raw_close": -100.0
+    }
+  ],
+  "volume_with_commas": 84,
+  "volume_missing": 53,
+  "rows_per_symbol": {
+    "AAPL": 742,
+    "GOOGL": 744,
+    "MSFT": 740
+  },
+  "date_range": {
+    "start": "2023-01-03",
+    "end": "2025-11-17"
+  },
+  "missing_weekdays_per_symbol": {
+    "AAPL": 8,
+    "GOOGL": 6,
+    "MSFT": 10
+  }
+}
