@@ -2,7 +2,7 @@
 
 Did a 20/50-day moving-average crossover make money on AAPL, GOOGL and MSFT over Jan 2023 to Nov 2025?
 
-**Short answer: no.** It lost 5.3% on the combined $300k, and every stock's Sharpe ratio was below cash. It did lose less than buy-and-hold, mainly because it was out of the market during two big sell-offs.
+**Short answer: no.** It lost 5.3% on the combined $300k, and no stock beat cash by a meaningful margin on a risk-adjusted basis (the best Sharpe ratio was GOOGL's 0.02, against a 4% risk-free rate). It did lose less than buy-and-hold, mainly because it was out of the market during two big sell-offs.
 
 ---
 
