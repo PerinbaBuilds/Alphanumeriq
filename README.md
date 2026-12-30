@@ -11,7 +11,9 @@ Did a 20/50-day moving-average crossover make money on AAPL, GOOGL and MSFT over
 - Python 3.10 or newer (tested on 3.13, with pandas 2.2 and 3.0)
 
 ```bash
-pip install -r requirements.txt
+git clone https://github.com/PerinbaBuilds/Alphanumeriq.git
+cd Alphanumeriq
+python -m pip install -r requirements.txt
 ```
 
 ## 2. How to run
@@ -19,22 +21,68 @@ pip install -r requirements.txt
 One command runs the whole pipeline (load, clean, backtest, metrics, report, charts):
 
 ```bash
-python main.py
+python main.py --sweep     # everything, including the parameter sweep (bonus)
+python main.py             # main backtest only, faster
 ```
 
-Example settings:
+Both write to `output/`. Running without `--sweep` rewrites `summary.txt` and `report.json` without the sweep results.
+
+### View the charts
+
+The charts are created automatically on every run. To open them on Windows (PowerShell):
+
+```powershell
+start output\equity_curve.png     # prices, trades, equity and drawdown
+start output\sweep_heatmap.png    # parameter sweep (made by --sweep)
+```
+
+On macOS use `open output/equity_curve.png`; on Linux use `xdg-open output/equity_curve.png`.
+
+### View the results
+
+```powershell
+cat output\summary.txt            # results table
+start output\trades.csv           # every trade, opens in Excel
+```
+
+### Try different settings
+
+`--output` saves to a separate folder, so the original results stay untouched.
 
 ```bash
-python main.py --fast 10 --slow 30                       # different SMA periods
-python main.py --capital 50000 --fee 0.0005              # $50k per stock, 0.05% per side
-python main.py --symbols AAPL MSFT --start 2024-01-01    # subset of stocks / dates
-python main.py --execution close                         # fill at the signal day's close
-python main.py --output runs/test1                       # write outputs somewhere else
-python main.py --sweep                                   # also run the parameter sweep (bonus)
-python main.py --help                                    # every option, with defaults
+python main.py --fast 10 --slow 30 --output runs/sma_10_30             # different SMA periods
+python main.py --fee 0 --output runs/no_fees                           # no trading costs
+python main.py --capital 50000 --fee 0.0005 --output runs/50k          # $50k per stock, 0.05% per side
+python main.py --symbols AAPL --output runs/aapl                       # one stock
+python main.py --symbols AAPL MSFT --start 2024-01-01 --output runs/2024   # subset of stocks / dates
+python main.py --execution close --output runs/close_fill              # fill at the signal day's close
 ```
 
-Run the tests:
+Each run makes its own chart, for example:
+
+```powershell
+start runs\sma_10_30\equity_curve.png
+```
+
+### Main options
+
+```bash
+python main.py --help       # the full list
+```
+
+| Option | Meaning | Default |
+|---|---|---|
+| `--fast` / `--slow` | SMA periods in days | 20 / 50 |
+| `--capital` | Starting cash per stock | 100000 |
+| `--fee` | Cost per buy or sell (0.001 = 0.1%) | 0.001 |
+| `--symbols` | Stocks to include | all |
+| `--start` / `--end` | Date range, YYYY-MM-DD | full file |
+| `--execution` | `next_open` or `close` | next_open |
+| `--risk-free` | Annual risk-free rate for Sharpe | 0.04 |
+| `--sweep` | Also run the parameter sweep | off |
+| `--output` | Folder for results | output |
+
+### Run the tests
 
 ```bash
 python -m pytest -q        # 13 tests
